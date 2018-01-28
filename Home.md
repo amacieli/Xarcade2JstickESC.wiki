@@ -1,0 +1,24 @@
+Welcome to the Xarcade2JstickESC wiki!
+
+## What is this
+This repository builds on the excellent Xarcade2Jstick program (for Linux/Ubuntu), and makes sure that the SELECT + START keys, when pressed together, exit MAME by simulating an ESC key press.  This has been hard-coded into the program for both Player 1 and Player 2.
+
+So, if:
+"1" and "3" are pressed at the same time, the "ESC" key is simulated.
+...and, if...
+"2" and "4" are pressed at the same time, the "ESC" key is simulated.
+
+Therefore, if all you want to do is have a way to get out of MAME games with only your X-Arcade joysticks, you can, and without using any additional macro programs (that very often fail to compile properly, and that I found particularly annoying).
+
+## Why did I build this
+At time of writing (Jan 28, 2018), the original Xarcade2Jstick program did not run as documented, leaving no way to exit MAME games.  Only Player 2 was configured to do something if "2" and "4" were pressed at the same time, and that combination only entered the MAME menu.  I wanted to avoid this altogether, and give both players a way to exit the game if they liked.
+
+## To install Xarcade2JstickESC
+First, go to your home directory
+`cd ~`
+Then get the source code for this program:
+`git clone https://github.com/amacieli/Xarcade2JstickESC`
+Now, change directory:
+`cd Xarcade2JstickESC`
+And build/compile the program:
+`make`

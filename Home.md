@@ -46,3 +46,27 @@ When in the Xarcade2JstickESC folder,
 and then
 
 `sudo make uninstall`
+
+## Technical stuff
+You can make similar modifications yourself.  The only file that I think you need to adjust is `main.c` in the `src` folder.
+
+The code that runs when "1" is pressed is:
+
+`                                case KEY_1:
+                                        if (keyStates[KEY_3] && xarcdev.ev[ctr].value) {
+                                                uinput_kbd_write(&uinp_kbd, KEY_ESC, 1, EV_KEY);
+                                                uinput_kbd_sleep();
+                                                uinput_kbd_write(&uinp_kbd, KEY_ESC, 0, EV_KEY);
+                                                combo = 2;
+                                                continue;
+                                        }
+                                        /* it's a key down, ignore */
+                                        if (xarcdev.ev[ctr].value)
+                                                continue;
+                                        if (!combo) {
+                                                uinput_gpad_write(&uinp_gpads[1], BTN_START, 1, EV_KEY);
+                                                uinput_gpad_sleep();
+                                                uinput_gpad_write(&uinp_gpads[1], BTN_START, 0, EV_KEY);
+                                        } else
+                                                combo--;
+                                        break;`

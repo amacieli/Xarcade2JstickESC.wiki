@@ -15,10 +15,17 @@ At time of writing (Jan 28, 2018), the original Xarcade2Jstick program did not r
 
 ## To install Xarcade2JstickESC
 First, go to your home directory
+
 `cd ~`
+
 Then get the source code for this program:
+
 `git clone https://github.com/amacieli/Xarcade2JstickESC`
+
 Now, change directory:
+
 `cd Xarcade2JstickESC`
+
 And build/compile the program:
+
 `make`

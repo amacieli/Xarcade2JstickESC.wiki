@@ -52,7 +52,8 @@ You can make similar modifications yourself.  The only file that I think you nee
 
 The code that runs when "1" is pressed is:
 
-```case KEY_1:
+```
+case KEY_1:
     if (keyStates[KEY_3] && xarcdev.ev[ctr].value) {
         uinput_kbd_write(&uinp_kbd, KEY_ESC, 1, EV_KEY);
         uinput_kbd_sleep();

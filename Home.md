@@ -11,7 +11,7 @@ So, if:
 Therefore, if all you want to do is have a way to get out of MAME games with only your X-Arcade joysticks, you can, and without using any additional macro programs (that very often fail to compile properly, and that I found particularly annoying).
 
 ## Why did I build this
-At time of writing (Jan 28, 2018), the original Xarcade2Jstick program did not run as documented, leaving no way to exit MAME games.  Only Player 2 was configured to do something if "2" and "4" were pressed at the same time, and that combination only entered the MAME menu.  I wanted to avoid this altogether, and give both players a way to exit the game if they liked.
+At time of writing (Jan 28, 2018), the original [Xarcade2Jstick](https://github.com/petrockblog/Xarcade2Jstick) program did not run as documented, leaving no way to exit MAME games.  Only Player 2 was configured to do something if "2" and "4" were pressed at the same time, and that combination only entered the MAME menu.  I wanted to avoid this altogether, and give both players a way to exit the game if they liked.
 
 ## To install Xarcade2JstickESC
 First, go to your home directory
@@ -29,3 +29,20 @@ Now, change directory:
 And build/compile the program:
 
 `make`
+
+Now the program has to be installed:
+
+`sudo make install`
+
+and then
+
+`sudo make installservice`
+
+## To uninstall Xarcade2JstickESC
+When in the Xarcade2JstickESC folder,
+
+`sudo make uninstallservice`
+
+and then
+
+`sudo make uninstall`

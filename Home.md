@@ -11,7 +11,13 @@ So, if:
 Therefore, if all you want to do is have a way to get out of MAME games with only your X-Arcade joysticks, you can, and without using any additional macro programs (that very often fail to compile properly, and that I found particularly annoying).
 
 ## Why did I build this
-At time of writing (Jan 28, 2018), the original [Xarcade2Jstick](https://github.com/petrockblog/Xarcade2Jstick) program did not run as documented, leaving no way to exit MAME games.  Only Player 2 was configured to do something if "2" and "4" were pressed at the same time, and that combination only entered the MAME menu.  I wanted to avoid this altogether, and give both players a way to exit the game if they liked.
+Two reasons:
+1. At time of writing (Jan 28, 2018), the original [Xarcade2Jstick](https://github.com/petrockblog/Xarcade2Jstick) program did not seem to run as documented, leaving no way to exit MAME games.  Only Player 2 was configured to do something if "2" and "4" were pressed at the same time, and that combination only entered the MAME menu.  I wanted to avoid this altogether, and give both players a way to exit the game if they liked.
+2. I wanted to avoid the use of separate macro programs just to exit MAME.  At the same time, I wanted to re-use as much of the RetroPie project as possible, allowing me to use my X-Arcade joystick not just for MAME*, but for other emulators as well.
+
+* RetroPie does not use the latest version of MAME, as it targets the Raspberry Pi.  There are two drawbacks with the Raspberry Pi that I found unacceptable:
+a) While RetroPie works very well when running on the Pi, I noticed that some MAME games did not play well, and dropped their frame rates considerably (e.g., R-Type LEO).  Therefore, I built an Ubuntu-based rig, running on a more-powerful microATX motherboard and AMD processor.
+b) Some of the games I wanted to play wouldn't work due to the age of the emulators involved.
 
 ## To install Xarcade2JstickESC
 First, go to your home directory
